@@ -1,0 +1,6 @@
+{
+  "name": "ExamReady — Exam Hall Packing Checklist",
+  "description": "Prepare for Theory, Practical, and Online exams with tailored packing checklists, live readiness progress, and an exam-day countdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
